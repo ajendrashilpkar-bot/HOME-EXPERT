@@ -1,0 +1,8 @@
+{
+  "appId": "in.homeexpert.app",
+  "appName": "HOME EXPERT",
+  "webDir": "dist",
+  "server": {
+    "androidScheme": "https"
+  }
+}
